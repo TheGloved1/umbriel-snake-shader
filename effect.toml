@@ -1,0 +1,4 @@
+[effects.preset."import.snake"]
+kind = "cursor"
+shader = "snake-cursor.glsl"
+radius = 0
