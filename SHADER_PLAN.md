@@ -181,8 +181,7 @@ Build a native Umbriel cursor-slot GLSL effect with a simple, stable, screen-spa
   reports `import.snake` compiled.
 - Growth/exit update: expanded the state registers to a 20-segment cap, added food-driven length
   growth, maximum-length off-screen travel, a three-second waiting lifecycle, and random edge
-  respawn at the default length. Created `snake-cursor.before-growth.glsl` and the matching imported
-  backup before this rewrite; Umbriel reports the new shader compiled.
+  respawn at the default length; Umbriel reports the shader compiled.
 - Idle-lifecycle update: read and write idle/food state independently of the snake lifecycle, so
   exiting and re-entering preserves the cursor's idle progression and food target; pointer motion
   still clears both. Umbriel reports the synchronized shader compiled.

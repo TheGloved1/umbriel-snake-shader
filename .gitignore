@@ -1,6 +1,2 @@
-helper/snake-helper
-helper/
-run-helper.sh
-stop-helper.sh
 core
 core.*

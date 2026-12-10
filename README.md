@@ -45,12 +45,9 @@ arbitrarily scaled or compressed preview video because it has no window/source i
 pixels. The cursor's idle timer and food target persist while the snake exits and re-enters; moving
 the cursor still resets idle mode.
 
-The pre-growth shader backup is [snake-cursor.before-growth.glsl](./snake-cursor.before-growth.glsl).
-
 Umbriel’s cursor-timeout path stops rendering cursor effects entirely. A manual cursor-image hide
 may leave the effect visible, but the compositor timeout removes it. A food fallback during that
 state would require Umbriel to keep the cursor slot alive or expose pointer state to a persistent
 screen effect; it cannot be added by this imported GLSL alone.
 
-The obsolete helper artifacts are kept locally for rollback history but are excluded from this
-repository; the active implementation is native GLSL only.
+The active implementation is native GLSL only.
